@@ -1,0 +1,112 @@
+/* External CSS */
+/* Navigation Bar */
+.navbar {
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ background-color: white;
+ padding: 18px 8%;
+ box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+.logo {
+ font-size: 26px;
+ font-weight: bold;
+ color: #172554;
+}
+.logo span {
+ color: #2563eb;
+}
+.nav-links a {
+ text-decoration: none;
+ color: #334155;
+ margin-left: 25px;
+ font-weight: 600;
+ transition: 0.3s;
+}
+.nav-links a:hover {
+ color: #2563eb;
+}
+/* Hero Button */
+.hero-btn {
+ display: inline-block;
+ background-color: white;
+ color: #1d4ed8;
+ padding: 13px 28px;
+ border-radius: 30px;
+ text-decoration: none;
+ font-weight: bold;
+ margin-top: 15px;
+ transition: 0.3s;
+}
+.hero-btn:hover {
+ background-color: #dbeafe;
+ transform: translateY(-3px);
+}
+/* Cards */
+.card {
+ transition: 0.3s;
+ border: 1px solid #edf0f5;
+}
+.card:hover {
+ transform: translateY(-8px);
+ box-shadow: 0 12px 25px rgba(37,99,235,0.15);
+}
+.number {
+ background-color: #dbeafe;
+ color: #2563eb;
+ display: inline-block;
+ padding: 8px 13px;
+ border-radius: 8px;
+ font-weight: bold;
+}
+/* Property Demonstration */
+.property-box {
+ background-color: #f8fafc;
+ padding: 20px;
+ margin-top: 18px;
+ border-radius: 10px;
+ border-left: 4px solid #2563eb;
+}
+.property-box h3 {
+ color: #1e40af;
+}
+.styled-text {
+ color: #7c3aed;
+ font-size: 19px;
+ font-family: Georgia, serif;
+}
+#special-text {
+ color: #059669;
+ font-weight: bold;
+ text-decoration: underline;
+}
+.bold-text {
+ font-weight: bold;
+}
+.italic-text {
+ font-style: italic;
+}
+.underline-text {
+ text-decoration: underline;
+}
+.uppercase-text {
+ text-transform: uppercase;
+ letter-spacing: 2px;
+}
+/* Responsive Design */
+@media (max-width: 650px) {
+ .navbar {
+ flex-direction: column;
+ gap: 15px;
+ }
+ .nav-links a {
+ margin: 0 7px;
+ font-size: 14px;
+ }
+ .hero h1 {
+ font-size: 32px;
+ }
+ .content {
+ width: 90%;
+ }
+}

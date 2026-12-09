@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Profile</title>
+<!-- External CSS -->
+<link rel="stylesheet" href="style.css">
+<!-- Internal CSS -->
+<style>
+/* Element Selector */
+h2 {
+color: #1e40af;
+font-size: 22px;
+}
+/* Class Selector */
+.student-name {
+color: #2563eb;
+font-size: 28px;
+}
+/* ID Selector */
+#profile-heading {
+text-align: center;
+color: #172554;
+}
+/* Attribute Selector */
+input[type="email"] {
+border: 2px solid #2563eb;
+padding: 10px;
+border-radius: 6px;
+}
+/* Combined Selector */
+.profile-card p {
+color: #475569;
+line-height: 1.7;
+}
+/* Specificity Demonstration */
+p {
+color: gray;
+}
+.highlight {
+color: green;
+}
+#special {
+color: red;
+}
+/* Inheritance */
+.profile-card {
+font-family: Arial, sans-serif;
+color: #334155;
+}
+</style>
+</head>
+<body>
+<!-- Navigation -->
+<nav class="navbar">
+<h1>Student<span>Profile</span></h1>
+<a href="#about">About</a>
+<a href="#academic">Academics</a>
+<a href="#skills">Skills</a>
+</nav>
+<!-- Header -->
+<header class="hero">
+<h1 id="profile-heading">My Student Profile</h1>
+<p>Welcome to my personal academic profile</p>
+</header>
+<main class="container">
+<!-- Profile Section -->
+<section class="profile-card" id="about">
+<div class="profile-image">
+<div class="avatar">YS</div>
+</div>
+<h2 class="student-name">Yash Sharma</h2>
+<p class="course">B.Tech - Computer Science Engineering</p>
+<p>
+Hello! I am a computer science student passionate
+about programming, technology and web development.
+I enjoy learning new skills and building creative projects.
+</p>
+<div class="details">
+<p><strong>Student ID:</strong> 2026CSE001</p>
+<p><strong>College:</strong> Chitkara University</p>
+<p><strong>Year:</strong> First Year</p>
+<p><strong>Location:</strong> India</p>
+</div>
+</section>
+<!-- Academic Details -->
+<section class="info-section" id="academic">
+<h2>Academic Details</h2>
+<div class="academic-grid">
+<div class="info-box">
+<h3>10th Grade</h3>
+<p>84%</p>
+</div>
+<div class="info-box">
+<h3>12th Grade</h3>
+<p>70%</p>
+</div>
+<div class="info-box">
+<h3>Current CGPA</h3>
+<p>8.5</p>
+</div>
+</div>
+</section>
+<!-- Skills -->
+<section class="info-section" id="skills">
+<h2>My Skills</h2>
+<div class="skills">
+<span>HTML</span>
+<span>CSS</span>
+<span>Python</span>
+<span>C Programming</span>
+<span>Problem Solving</span>
+</div>
+</section>
+<!-- Specificity Demonstration -->
+<section class="info-section">
+<h2>CSS Specificity Demonstration</h2>
+<p>This is an element selector example.</p>
+<p class="highlight">
+This is a class selector example.
+</p>
+<p id="special" class="highlight">
+This is an ID selector example.
+</p>
+</section>
+<!-- Attribute Selector -->
+<section class="info-section">
+<h2>Contact Information</h2>
+<form>
+<label>Email Address:</label>
+<input type="email" placeholder="Enter your email">
+<button type="submit">Submit</button>
+</form>
+</section>
+</main>
+<footer>
+<p>© 2026 Student Profile | Created using HTML and CSS</p>
+</footer>
+</body>
+</html>

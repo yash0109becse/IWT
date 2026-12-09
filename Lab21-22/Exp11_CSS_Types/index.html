@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>CSS Learning Hub</title>
+ <!-- External CSS -->
+ <link rel="stylesheet" href="style.css">
+ <!-- Internal CSS -->
+ <style>
+ body {
+ background-color: #f4f6fb;
+ font-family: 'Segoe UI', Arial, sans-serif;
+ margin: 0;
+ }
+ .hero {
+ background: linear-gradient(120deg, #172554, #2563eb);
+ color: white;
+ text-align: center;
+ padding: 75px 20px;
+ }
+ .hero h1 {
+ font-size: 42px;
+ margin-bottom: 12px;
+ }
+ .hero p {
+ font-size: 18px;
+ color: #dbeafe;
+ }
+ .content {
+ width: 85%;
+ max-width: 1100px;
+ margin: 40px auto;
+ }
+ .section-title {
+ text-align: center;
+ font-size: 30px;
+ color: #172554;
+ margin-bottom: 25px;
+ }
+ .cards {
+ display: flex;
+ gap: 22px;
+ flex-wrap: wrap;
+ justify-content: center;
+ }
+ .card {
+ background-color: white;
+ width: 260px;
+ padding: 25px;
+ border-radius: 12px;
+ box-shadow: 0 5px 18px rgba(0,0,0,0.07);
+ }
+ .card h3 {
+ color: #2563eb;
+ font-size: 22px;
+ }
+ .card p {
+ color: #64748b;
+ line-height: 1.7;
+ }
+ .highlight {
+ color: #2563eb;
+ font-weight: bold;
+ }
+ .demo {
+ background-color: white;
+ padding: 30px;
+ border-radius: 12px;
+ margin-top: 35px;
+ box-shadow: 0 5px 18px rgba(0,0,0,0.07);
+ }
+ .demo h2 {
+ color: #172554;
+ }
+ footer {
+ background-color: #172554;
+ color: white;
+ text-align: center;
+ padding: 20px;
+ margin-top: 50px;
+ }
+ </style>
+</head>
+<body>
+ <!-- Navigation Bar -->
+ <nav class="navbar">
+ <div class="logo">CSS<span>Hub</span></div>
+ <div class="nav-links">
+ <a href="#home">Home</a>
+ <a href="#types">Types of CSS</a>
+ <a href="#demo">Examples</a>
+ </div>
+ </nav>
+ <!-- Hero Section -->
+ <header class="hero" id="home">
+ <h1>Learn CSS Styling</h1>
+ <p>Design beautiful websites with the power of CSS.</p>
+ <a href="#types" class="hero-btn">Explore More</a>
+ </header>
+ <!-- Main Content -->
+ <main class="content">
+ <h2 class="section-title" id="types">
+ Three Types of CSS
+ </h2>
+ <div class="cards">
+ <div class="card">
+ <div class="number">01</div>
+ <h3>Inline CSS</h3>
+ <p>
+ Inline CSS is written directly inside an HTML
+ element using the style attribute.
+ </p>
+ <p class="highlight">Example: style="color: blue;"</p>
+ </div>
+ <div class="card">
+ <div class="number">02</div>
+ <h3>Internal CSS</h3>
+ <p>
+ Internal CSS is written inside the style tag
+ within the head section of HTML.
+ </p>
+ <p class="highlight">Example: style tag</p>
+ </div>
+ <div class="card">
+ <div class="number">03</div>
+ <h3>External CSS</h3>
+ <p>
+ External CSS is written in a separate CSS file
+ and connected using a link tag.
+ </p>
+ <p class="highlight">Example: style.css</p>
+ </div>
+ </div>
+ <!-- CSS Properties Demonstration -->
+ <section class="demo" id="demo">
+ <h2>CSS Properties & Selectors</h2>
+ <p>
+ CSS is used to control the appearance of webpages.
+ It provides different properties to style HTML elements.
+ </p>
+ <div class="property-box">
+ <h3>Typography & Colors</h3>
+ <p style="color: #2563eb; font-size: 20px;">
+ This text demonstrates Inline CSS.
+ </p>
+ <p class="styled-text">
+ This text demonstrates External CSS.
+ </p>
+ <p id="special-text">
+ This text demonstrates an ID selector.
+ </p>
+ </div>
+ <div class="property-box">
+ <h3>Text Formatting</h3>
+ <p class="bold-text">Bold Text Example</p>
+ <p class="italic-text">Italic Text Example</p>
+ <p class="underline-text">Underlined Text Example</p>
+ <p class="uppercase-text">Text Transformation Example</p>
+ </div>
+ <div class="property-box">
+ <h3>CSS Units</h3>
+ <p>Pixels (px): Used for fixed sizes.</p>
+ <p>Percentage (%): Used for relative sizes.</p>
+ <p>REM: Used for scalable font sizes and spacing.</p>
+ </div>
+ </section>
+ </main>
+ <!-- Footer -->
+ <footer>
+ <p>CSS Learning Hub | Created for Web Technology Practical</p>
+ <p>Designed using HTML and CSS</p>
+ </footer>
+</body>
+</html>

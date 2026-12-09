@@ -1,0 +1,185 @@
+/* External CSS */
+/* Universal Selector */
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+/* Body Styling */
+body {
+background-color: #f1f5f9;
+font-family: Arial, sans-serif;
+}
+/* Navigation Bar */
+.navbar {
+background-color: #172554;
+color: white;
+padding: 20px 8%;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+.navbar h1 {
+font-size: 25px;
+}
+.navbar span {
+color: #60a5fa;
+}
+.navbar a {
+color: white;
+text-decoration: none;
+margin-left: 20px;
+font-weight: bold;
+}
+.navbar a:hover {
+color: #60a5fa;
+}
+/* Hero Section */
+.hero {
+background: linear-gradient(120deg, #1e3a8a, #3b82f6);
+color: white;
+text-align: center;
+padding: 45px 20px;
+}
+.hero h1 {
+font-size: 34px;
+margin-bottom: 10px;
+}
+.hero p {
+color: #dbeafe;
+}
+/* Main Container */
+.container {
+width: 85%;
+max-width: 1000px;
+margin: 35px auto;
+}
+/* Profile Card */
+.profile-card {
+background-color: white;
+padding: 30px;
+border-radius: 15px;
+text-align: center;
+box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+border: 1px solid #e2e8f0;
+}
+.avatar {
+width: 100px;
+height: 100px;
+background: linear-gradient(135deg, #2563eb, #7c3aed);
+color: white;
+border-radius: 50%;
+margin: 0 auto 20px;
+display: flex;
+justify-content: center;
+align-items: center;
+font-size: 32px;
+font-weight: bold;
+}
+.course {
+color: #2563eb !important;
+font-weight: bold;
+margin: 10px 0;
+}
+.details {
+margin-top: 20px;
+padding: 15px;
+background-color: #f8fafc;
+border-radius: 10px;
+text-align: left;
+}
+/* Information Sections */
+.info-section {
+background-color: white;
+padding: 25px;
+margin-top: 25px;
+border-radius: 12px;
+box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+.info-section h2 {
+margin-bottom: 20px;
+border-bottom: 2px solid #dbeafe;
+padding-bottom: 10px;
+}
+/* Academic Cards */
+.academic-grid {
+display: flex;
+gap: 20px;
+flex-wrap: wrap;
+}
+.info-box {
+flex: 1;
+min-width: 150px;
+background-color: #eff6ff;
+padding: 22px;
+text-align: center;
+border-radius: 10px;
+}
+.info-box h3 {
+color: #1e40af;
+margin-bottom: 12px;
+}
+.info-box p {
+color: #2563eb;
+font-size: 25px;
+font-weight: bold;
+}
+/* Skills */
+.skills {
+display: flex;
+gap: 12px;
+flex-wrap: wrap;
+}
+.skills span {
+background-color: #dbeafe;
+color: #1e40af;
+padding: 10px 18px;
+border-radius: 20px;
+font-weight: bold;
+}
+/* Contact Form */
+form {
+display: flex;
+flex-direction: column;
+gap: 12px;
+}
+input {
+width: 100%;
+max-width: 400px;
+}
+button {
+background-color: #2563eb;
+color: white;
+padding: 12px;
+border: none;
+border-radius: 6px;
+width: 120px;
+cursor: pointer;
+}
+button:hover {
+background-color: #1e40af;
+}
+/* Footer */
+footer {
+background-color: #172554;
+color: white;
+text-align: center;
+padding: 20px;
+margin-top: 40px;
+}
+/* Responsive Design */
+@media (max-width: 600px) {
+.navbar {
+flex-direction: column;
+gap: 15px;
+}
+.navbar a {
+margin: 5px;
+}
+.container {
+width: 92%;
+}
+.hero h1 {
+font-size: 26px;
+}
+}

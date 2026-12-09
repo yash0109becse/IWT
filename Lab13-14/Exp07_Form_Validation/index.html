@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <title>Registration Form with Validation</title>
+</head>
+<body>
+ <h1>Student Registration</h1>
+ <form>
+ <!-- required = cannot be empty -->
+ <!-- minlength / maxlength = number of characters allowed -->
+ <p>Name:
+ <input type="text" required minlength="3" maxlength="30">
+ </p>
+ <!-- type="email" checks for a valid email like abc@gmail.com -->
+ <p>Email:
+ <input type="email" required>
+ </p>
+ <!-- pattern = a rule the text must follow. Here: exactly 10 digits -->
+ <p>Mobile:
+ <input type="text" required pattern="[0-9]{10}" title="Enter 10 digits">
+ </p>
+ <!-- Password: at least 6 characters -->
+ <p>Password:
+ <input type="password" required minlength="6">
+ </p>
+ <!-- min / max = smallest and largest number allowed -->
+ <p>Age:
+ <input type="number" required min="17" max="30">
+ </p>
+ <p>Marks in 12th (%):
+ <input type="number" required min="0" max="100">
+ </p>
+ <p>Gender:
+ <input type="radio" name="gender" required> Male
+ <input type="radio" name="gender"> Female
+ </p>
+ <p>Course:
+ <select required>
+ <option value="">-- Select --</option>
+ <option>BCA</option>
+ <option>B.Tech</option>
+ <option>BBA</option>
+ </select>
+ </p>
+ <p>Address:<br>
+ <textarea rows="4" cols="30" required maxlength="100"></textarea>
+ </p>
+ <p>
+ <input type="checkbox" required> I agree that the details are correct
+ </p>
+ <input type="submit" value="Register">
+ <input type="reset" value="Clear">
+ </form>
+</body>
+</html>
